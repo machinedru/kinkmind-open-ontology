@@ -1,5 +1,6 @@
 # KinkMind Human Sexual Psychology Ontology (v1.0.0)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24916314.svg)](https://doi.org/10.5281/zenodo.24916314)
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 [![Homepage](https://img.shields.io/badge/Atlas-kinkmind.com-e8a688)](https://kinkmind.com)
 
@@ -9,6 +10,7 @@ An open, non-pathologizing, machine-readable ontology and weighted semantic know
 - **Taxonomy & Weighting Methodology**: https://kinkmind.com/methodology
 - **Editorial & Neutrality Policy**: https://kinkmind.com/editorial-policy
 - **Full Directory & Glossary**: https://kinkmind.com/directory · https://kinkmind.com/glossary
+- **CERN Zenodo Concept DOI**: https://doi.org/10.5281/zenodo.24916314
 
 ## Dataset Summary
 
@@ -52,4 +54,4 @@ for u, v, w in sorted(bridges, key=lambda x: -x[2])[:10]:
 
 ## How to Cite
 
-> KinkMind Editorial Board (2026). *KinkMind Human Sexual Psychology Ontology (v1.0.0)* [Dataset]. https://kinkmind.com/methodology
+> KinkMind Editorial Board (2026). *KinkMind Human Sexual Psychology Ontology (v1.0.0)* [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.24916314 · https://kinkmind.com/methodology
