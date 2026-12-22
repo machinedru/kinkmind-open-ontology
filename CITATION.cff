@@ -1,18 +1,16 @@
 cff-version: 1.2.0
-message: "If you use this ontology or graph dataset in research, visualization, or NLP projects, please cite it as below."
-title: "KinkMind Human Sexual Psychology Ontology"
-version: "1.0.0"
-date-released: "2026-12-07"
+message: "If you use this ontology or bibliography index in research, please cite it as below."
+title: "KinkMind Open Human Sexual Psychology Ontology"
+version: "2.1.0"
+date-released: "2026-12-21"
+doi: "10.5281/zenodo.24916314"
+url: "https://kinkmind.com/en/methodology"
+repository-code: "https://github.com/machinedru/kinkmind-open-ontology"
 license: "CC-BY-NC-4.0"
-url: "https://kinkmind.com/methodology"
-repository-code: "https://kinkmind.com"
 authors:
-  - name: "KinkMind Editorial Board"
-    website: "https://kinkmind.com/about"
+  - name: "KinkMind Research Editorial Group"
 keywords:
-  - human sexuality
-  - psychology ontology
+  - sexual psychology
   - knowledge graph
-  - intimacy dynamics
-  - semantic network
-  - multilingual taxonomy
+  - intimacy taxonomy
+  - multilingual ontology

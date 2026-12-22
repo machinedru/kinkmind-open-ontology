@@ -1,0 +1,39 @@
+{
+  "name": "kinkmind-open-ontology",
+  "title": "KinkMind Open Human Sexual Psychology Ontology (v2.1)",
+  "version": "2.1.0",
+  "license": "CC-BY-NC-4.0",
+  "homepage": "https://kinkmind.com/en/methodology",
+  "description": "Non-explicit, bilingual/trilingual open taxonomy of 1,600 adult sexual psychology concepts, 11 psychological regions, 9,158 weighted semantic relations, and verified peer-reviewed DOI bibliography index.",
+  "keywords": [
+    "sexual psychology",
+    "ontology",
+    "knowledge graph",
+    "human intimacy",
+    "taxonomy",
+    "bilingual dataset",
+    "NLP"
+  ],
+  "resources": [
+    {
+      "name": "taxonomy-json",
+      "path": "kinkmind-taxonomy-v2.1.json",
+      "format": "json"
+    },
+    {
+      "name": "taxonomy-csv",
+      "path": "kinkmind-taxonomy-v2.1.csv",
+      "format": "csv"
+    },
+    {
+      "name": "edges-csv",
+      "path": "kinkmind-edges-v2.1.csv",
+      "format": "csv"
+    },
+    {
+      "name": "bibliography-dois-csv",
+      "path": "kinkmind-bibliography-dois-v2.1.csv",
+      "format": "csv"
+    }
+  ]
+}
